@@ -42,8 +42,8 @@ argocd:
 
   repo_url: https://github.com/argoproj/argo-cd
   license: APACHE-2.0
-  version: 3.6.1
-  sha256: 46d2fc941071f0a0c36326a67a431d34b1479e1a24737f7b367abc93968beadc
+  version: 3.6.2
+  sha256: 80cc51ce8eb39d5601d54fd14225ed15a04ccf4baa3427f5c1e72a4e342aa0b2
 asdf:
   description: >
     Extendable version manager with support for Ruby, Node.js, Elixir, Erlang & more
@@ -74,8 +74,8 @@ codegraph:
 
   repo_url: https://github.com/colbymchenry/codegraph
   license: MIT
-  version: 1.6.2
-  sha256: ef0af416092128fb1ccc723786000b7edf4a6971fe604acd08bf966e4f37b828
+  version: 1.6.4
+  sha256: 8477f3841cba6ac8c45847d42eb5254f1f2d7fbc3045baf333e1cbe92267022d
   package_dir: true
   package_exe: bin/codegraph
 cr:
@@ -98,8 +98,8 @@ crush:
 
   repo_url: https://github.com/charmbracelet/crush
   license: FSL-1.1-MIT
-  version: 0.101.0
-  sha256: cf234948e3d7c5236d18a048a38f25a7df9ca24ba0b8fdaa525d45c5f705f99a
+  version: 0.102.0
+  sha256: 7930cc14a2dec3a857ddd2070c863c1c5d7edb335d20cdfb65a5b44e62a0ca1e
 ct:
   description: >
     Hosting Helm Charts via GitHub Pages and Releases
@@ -153,8 +153,8 @@ doctl:
 
   repo_url: https://github.com/digitalocean/doctl
   license: APACHE-2.0
-  version: 2.5.0
-  sha256: 4901eb107ea2efb59b172094117136bd983a653b6599e2aa51b7b72d7cd98f4c
+  version: 2.7.0
+  sha256: 1033caac941fe6238aa3b3170ac2651117ab259f2eaaa87a252164ed4df405ee
 exo:
   description: >
     Command-line tool for everything at Exoscale: compute, storage, dns.
@@ -175,8 +175,8 @@ flux:
 
   repo_url: https://github.com/fluxcd/flux2
   license: APACHE-2.0
-  version: 2.10.0
-  sha256: 208dd7012c04fedeed5b2d0b6e63df3b15b1c34a381527811685c098bc9f8659
+  version: 2.10.1
+  sha256: 967365ff84aabc97871827ff33713ef0c09f62dd83c18759e3a5e39adcea9285
 flyctl:
   description: >
     Command line tools for fly.io services
@@ -186,8 +186,8 @@ flyctl:
 
   repo_url: https://github.com/superfly/flyctl
   license: APACHE-2.0
-  version: 0.5.10
-  sha256: 2f96f16e9ccaf273acb17ef39bd018de4fea8bf4ee905e85de93ca2a723b03fb
+  version: 0.5.14
+  sha256: 0ff9abeae51ef2efe5eec13e260c2090a533f8250b1bed7094acdbc7b8e5a9a5
 golangci-lint:
   description: >
     Fast linters runner for Go
@@ -318,8 +318,8 @@ pi:
 
   repo_url: https://github.com/earendil-works/pi
   license: MIT
-  version: 1.5.2
-  sha256: 811c6f2c9e7aaee252b5404252e556fb713aa209c1f7f924226aa77d4ef70cb5
+  version: 1.6.0
+  sha256: ef77dbe4379b3bdeb425a1e1b862fa3c915c255000dfe4965c98eee96a5765d1
   package_dir: true
 rtk:
   description: >
@@ -330,8 +330,8 @@ rtk:
 
   repo_url: https://github.com/rtk-ai/rtk
   license: MIT
-  version: 1.0.1
-  sha256: 5b919c3bccb799b67a61866d0e617410a4fcdf173e2614440e59de2fa2003436
+  version: 1.2.1
+  sha256: 75f64525711be935657a6b228d929c24bd9d1ab7d640ea374a8b913e5b5bac05
 shellcheck:
   description: >
     ShellCheck, a static analysis tool for shell scripts
@@ -374,8 +374,8 @@ solc:
 
   repo_url: https://github.com/ethereum/solidity
   license: GPL-3.0
-  version: 0.8.38
-  sha256: 65c3180a336eabb6bdc4bbd49cc405aeb233976964ae6c11fba2a6c8be8f3243
+  version: 0.8.39
+  sha256: b8b0642d46838575d3177628b685564b52f51f2aee546cb4dce781951d23c666
 sqlc:
   description: >
     Generate type-safe code from SQL
