@@ -42,8 +42,8 @@ argocd:
 
   repo_url: https://github.com/argoproj/argo-cd
   license: APACHE-2.0
-  version: 3.6.1
-  sha256: 46d2fc941071f0a0c36326a67a431d34b1479e1a24737f7b367abc93968beadc
+  version: 3.6.3
+  sha256: 3750cd7ed2a2ef05c640344b86f29aa99c9783e847c8f326c81e3900ad39412b
 asdf:
   description: >
     Extendable version manager with support for Ruby, Node.js, Elixir, Erlang & more
@@ -74,8 +74,8 @@ codegraph:
 
   repo_url: https://github.com/colbymchenry/codegraph
   license: MIT
-  version: 1.6.2
-  sha256: ef0af416092128fb1ccc723786000b7edf4a6971fe604acd08bf966e4f37b828
+  version: 1.6.5
+  sha256: fc217463ca176eb87247a8506736b9593049513a9bd4e29feffda11d726b3e50
   package_dir: true
   package_exe: bin/codegraph
 cr:
@@ -98,8 +98,8 @@ crush:
 
   repo_url: https://github.com/charmbracelet/crush
   license: FSL-1.1-MIT
-  version: 0.101.0
-  sha256: cf234948e3d7c5236d18a048a38f25a7df9ca24ba0b8fdaa525d45c5f705f99a
+  version: 0.104.0
+  sha256: e18659eaa503183c8e9bb30931c493d0384dd28a0b18c644e38313507bc2a405
 ct:
   description: >
     Hosting Helm Charts via GitHub Pages and Releases
@@ -153,8 +153,8 @@ doctl:
 
   repo_url: https://github.com/digitalocean/doctl
   license: APACHE-2.0
-  version: 2.5.0
-  sha256: 4901eb107ea2efb59b172094117136bd983a653b6599e2aa51b7b72d7cd98f4c
+  version: 2.11.0
+  sha256: 450bee1a6b7564971349992f7f57951635ad5cc62426ca0e0663bedb66dc3bfe
 exo:
   description: >
     Command-line tool for everything at Exoscale: compute, storage, dns.
@@ -164,8 +164,8 @@ exo:
 
   repo_url: https://github.com/exoscale/cli
   license: APACHE-2.0
-  version: 1.104.1
-  sha256: 79622e7c5b1594541704c6f34baf7a09da481ae5d7f79607df05b236617fa56d
+  version: 1.105.0
+  sha256: bf7c4a86fad274643f6bc4298dfec4c692b60766bcb51f0db10d916a90ec10d0
 flux:
   description: >
     Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
@@ -175,8 +175,8 @@ flux:
 
   repo_url: https://github.com/fluxcd/flux2
   license: APACHE-2.0
-  version: 2.10.0
-  sha256: 208dd7012c04fedeed5b2d0b6e63df3b15b1c34a381527811685c098bc9f8659
+  version: 2.10.1
+  sha256: 967365ff84aabc97871827ff33713ef0c09f62dd83c18759e3a5e39adcea9285
 flyctl:
   description: >
     Command line tools for fly.io services
@@ -186,8 +186,8 @@ flyctl:
 
   repo_url: https://github.com/superfly/flyctl
   license: APACHE-2.0
-  version: 0.5.10
-  sha256: 2f96f16e9ccaf273acb17ef39bd018de4fea8bf4ee905e85de93ca2a723b03fb
+  version: 0.5.19
+  sha256: 403d14a46d495d112c98dcf42aacd397833f5e471eb2b6c6f42cde4bbca45a0a
 golangci-lint:
   description: >
     Fast linters runner for Go
@@ -296,8 +296,8 @@ opencode:
 
   repo_url: https://github.com/anomalyco/opencode
   license: MIT
-  version: 2.3.0
-  sha256: fc0f81522aceeabac47693d88389efa2bc517ce74c2c38fd6967819fcc6e4d3b
+  version: 2.4.2
+  sha256: 452912288f934d1771bd5bd0d8611ba3a6adc3db3ac3333c37facf373770ba66
 packer:
   description: >
     Packer is a tool for creating identical machine images for multiple platforms from a single source configuration.
@@ -307,8 +307,8 @@ packer:
 
   repo_url: https://github.com/hashicorp/packer
   license: MPL-2.0
-  version: 1.16.2
-  sha256: abbfe0cf74985084112659b53e3565f264f70a20914c3b7c4f789f54f61c2414
+  version: 1.16.3
+  sha256: 9d625866a239583652e6ea210234abfd6416a27459cd482e5a03a845b9726d6c
 pi:
   description: >
     AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
@@ -318,8 +318,8 @@ pi:
 
   repo_url: https://github.com/earendil-works/pi
   license: MIT
-  version: 1.5.2
-  sha256: 811c6f2c9e7aaee252b5404252e556fb713aa209c1f7f924226aa77d4ef70cb5
+  version: 1.7.0
+  sha256: 42f7ed67e83f727fe51dd2746d50dc45c7d1784159a9518296a282402ac68f4a
   package_dir: true
 rtk:
   description: >
@@ -374,8 +374,8 @@ solc:
 
   repo_url: https://github.com/ethereum/solidity
   license: GPL-3.0
-  version: 0.8.38
-  sha256: 65c3180a336eabb6bdc4bbd49cc405aeb233976964ae6c11fba2a6c8be8f3243
+  version: 0.8.39
+  sha256: b8b0642d46838575d3177628b685564b52f51f2aee546cb4dce781951d23c666
 sqlc:
   description: >
     Generate type-safe code from SQL
@@ -440,8 +440,8 @@ terragrunt:
 
   repo_url: https://github.com/gruntwork-io/terragrunt
   license: MIT
-  version: 1.2.2
-  sha256: 1ba4ad11cf6ac277e8ba59a3fdceb8576778e22f6a24bedd542e91bad9f36491
+  version: 1.2.3
+  sha256: f55f5943f7a5976b1a3675bbbe540cf81bbba3e415c18e980203f0fd664dae6b
 tflint:
   description: >
     A Pluggable Terraform Linter
