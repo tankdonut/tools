@@ -337,12 +337,12 @@ shellcheck:
     ShellCheck, a static analysis tool for shell scripts
 
   download_url: >
-    {{repo_url}}/releases/download/v{{version}}/{{name}}-v{{version}}.{{os|capitalize}}.{{rust_arch}}.tar.xz
+    {{repo_url}}/releases/download/v{{version}}/{{name}}-v{{version}}.{{os}}.{{rust_arch}}.tar.xz
 
   repo_url: https://github.com/koalaman/shellcheck
   license: GPL-3.0
   version: 0.12.0
-  sha256: 8c3be12b05d5c177a04c29e3c78ce89ac86f1595681cab149b65b97c4e227198
+  sha256: 28827970d4166f58329182a0593f506ea54b40e34f18414ff43392baff9dc754
 shfmt:
   description: >
     A shell parser, formatter, and interpreter with bash and zsh support; includes shfmt
