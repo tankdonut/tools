@@ -20,6 +20,8 @@ from tasks.tools._updates import (
 
 logger = logging.getLogger(__name__)
 
+PR_ASSIGNEE = "tankdonut"
+
 
 @task
 def update(
@@ -232,6 +234,16 @@ def update(
                 console.print(
                     f"  [yellow]⚠[/yellow] Failed to add label: {label_result.stderr.strip()}"
                 )
+
+            assignee_result = subprocess.run(
+                ["gh", "pr", "edit", pr_number, "--add-assignee", PR_ASSIGNEE],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            if assignee_result.returncode != 0:
+                msg = assignee_result.stderr.strip()
+                console.print(f"  [yellow]⚠[/yellow] Failed to add assignee: {msg}")
 
             merge_result = subprocess.run(
                 ["gh", "pr", "merge", pr_number, "--auto", "--squash", "--delete-branch"],
