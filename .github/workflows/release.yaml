@@ -235,5 +235,6 @@ jobs:
           git push --force origin "HEAD:refs/heads/${BRANCH}"
           gh pr create --title "chore: release ${TAG}" \
             --body "Automated changelog and version bump for ${TAG}." \
-            --base main --head "${BRANCH}"
+            --base main --head "${BRANCH}" \
+            --assignee tankdonut
           gh pr merge "${BRANCH}" --squash --admin --delete-branch

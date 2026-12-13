@@ -1116,6 +1116,13 @@ class TestAutomationSkippedDisplay:
         assert "Checked Versions" in captured_body
         assert "v4.0.0 (2d)" in captured_body
 
+        assignee_calls = [
+            c
+            for c in gh_commands
+            if isinstance(c, list) and "pr" in c and "edit" in c and "--add-assignee" in c
+        ]
+        assert assignee_calls == [["gh", "pr", "edit", "1", "--add-assignee", "tankdonut"]]
+
 
 class TestExtractSemverFromTag:
     """Test extract_semver_from_tag helper."""

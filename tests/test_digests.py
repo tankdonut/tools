@@ -111,6 +111,29 @@ class TestFetchAssetDigest:
             )
             assert result == "fallback_hash"
 
+    @patch("tasks.lib.digests._resolve_release_tag")
+    @patch("tasks.lib.digests.subprocess.run")
+    def test_api_case_insensitive_fallback_uses_ascii_downcase(self, mock_run, mock_tag):
+        mock_tag.return_value = "v0.12.0"
+        hex_val = "cd" * 32
+        mock_run.side_effect = [
+            Mock(returncode=0, stdout=""),
+            Mock(returncode=0, stdout=f"sha256:{hex_val}\n"),
+        ]
+
+        result = fetch_asset_digest(
+            "koalaman",
+            "shellcheck",
+            "0.12.0",
+            "shellcheck-v0.12.0.Linux.x86_64.tar.xz",
+            "shellcheck",
+            {},
+        )
+        assert result == hex_val
+        jq_expr = mock_run.call_args_list[1].args[0][-1]
+        assert "ascii_downcase" in jq_expr
+        assert "shellcheck-v0.12.0.linux.x86_64.tar.xz" in jq_expr
+
     @patch("tasks.lib.digests._fetch_hashicorp_sha256")
     def test_hashicorp_tool(self, mock_hc):
         mock_hc.return_value = "hashicorp_hash_abc123"

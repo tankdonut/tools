@@ -248,14 +248,14 @@ def fetch_asset_digest(
             if digest:
                 return digest
 
-        escaped = asset_filename.replace(".", "\\.").replace("+", "\\+")
+        lower_filename = asset_filename.lower()
         result = subprocess.run(
             [
                 "gh",
                 "api",
                 f"repos/{owner}/{repo}/releases/tags/{tag}",
                 "--jq",
-                f'.assets[] | select(.name | test("^{escaped}$"; "i")) | .digest',
+                f'.assets[] | select((.name | ascii_downcase) == "{lower_filename}") | .digest',
             ],
             capture_output=True,
             text=True,
